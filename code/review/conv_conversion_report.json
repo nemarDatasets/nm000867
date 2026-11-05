@@ -1,0 +1,1916 @@
+{
+  "id": "doi_10_13026_x3vc_p627",
+  "cid": "doi:10.13026/x3vc-p627",
+  "format": "table",
+  "formats_seen": {
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 35,
+  "recordings": [
+    {
+      "bids": "sub-01/nirs/sub-01_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 504214,
+      "n_times_out": 504214,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 504214,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2016.86,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 503556,
+      "n_times_out": 503556,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 503556,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2014.22,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 490421,
+      "n_times_out": 490421,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 490421,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1961.68,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 495146,
+      "n_times_out": 495146,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 495146,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1980.58,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 482341,
+      "n_times_out": 482341,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 482341,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1929.36,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 524157,
+      "n_times_out": 524157,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 524157,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2096.63,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-12/nirs/sub-12_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 490650,
+      "n_times_out": 490650,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 490650,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1962.6,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-13/nirs/sub-13_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 476464,
+      "n_times_out": 476464,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 476464,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1905.86,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-15/nirs/sub-15_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 495555,
+      "n_times_out": 495555,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 495555,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1982.22,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-16/nirs/sub-16_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 315164,
+      "n_times_out": 315164,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 315164,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1260.66,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-17/nirs/sub-17_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 514784,
+      "n_times_out": 514784,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 514784,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2059.14,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-18/nirs/sub-18_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 471682,
+      "n_times_out": 471682,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 471682,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1886.73,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-19/nirs/sub-19_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 499392,
+      "n_times_out": 499392,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 499392,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1997.57,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-20/nirs/sub-20_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 482324,
+      "n_times_out": 482324,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 482324,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1929.3,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-21/nirs/sub-21_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 511030,
+      "n_times_out": 511030,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 511030,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2044.12,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-22/nirs/sub-22_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 488543,
+      "n_times_out": 488543,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 488543,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1954.17,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-24/nirs/sub-24_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 492386,
+      "n_times_out": 492386,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 492386,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1969.54,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-25/nirs/sub-25_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 514651,
+      "n_times_out": 514651,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 514651,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2058.6,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-26/nirs/sub-26_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 531473,
+      "n_times_out": 531473,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 531473,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2125.89,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-27/nirs/sub-27_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 484192,
+      "n_times_out": 484192,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 484192,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1936.77,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-28/nirs/sub-28_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 482489,
+      "n_times_out": 482489,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 482489,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1929.96,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-29/nirs/sub-29_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 508820,
+      "n_times_out": 508820,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 508820,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2035.28,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-30/nirs/sub-30_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 488241,
+      "n_times_out": 488241,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 488241,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1952.96,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-31/nirs/sub-31_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 492499,
+      "n_times_out": 492499,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 492499,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1970.0,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-32/nirs/sub-32_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 482235,
+      "n_times_out": 482235,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 482235,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1928.94,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-33/nirs/sub-33_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 503794,
+      "n_times_out": 503794,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 503794,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2015.18,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-34/nirs/sub-34_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 510995,
+      "n_times_out": 510995,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 510995,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2043.98,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-35/nirs/sub-35_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 505523,
+      "n_times_out": 505523,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 505523,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2022.09,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-36/nirs/sub-36_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 515248,
+      "n_times_out": 515248,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 515248,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2060.99,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-37/nirs/sub-37_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 510547,
+      "n_times_out": 510547,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 510547,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2042.19,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-06/nirs/sub-06_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 492417,
+      "n_times_out": 492417,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 492417,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1969.67,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 530835,
+      "n_times_out": 530835,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 530835,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2123.34,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 486287,
+      "n_times_out": 486287,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 486287,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 1945.15,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-09/nirs/sub-09_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 525542,
+      "n_times_out": 525542,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 525542,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2102.17,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    },
+    {
+      "bids": "sub-10/nirs/sub-10_task-matb_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "csv"
+      ],
+      "n_times_src": 516193,
+      "n_times_out": 516193,
+      "n_ch_src": 16,
+      "n_ch_out": 16,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 249.9999999988063,
+      "fs_out": 249.9999999988063,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 0,
+      "events_out": 0,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 516193,
+      "mne_n_ch": 16,
+      "notes": [
+        "signals stored one per row in the source csv (rows_csv reader); rows as configured",
+        "hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627)"
+      ],
+      "events_stats": {
+        "raw_rows": 0,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 0,
+      "events_tsv": 0,
+      "events_max_onset_s": null,
+      "events_min_onset_s": null,
+      "events_onset_unparsable": 0,
+      "fs": 250.0,
+      "duration_s": 2064.77,
+      "pos_dim": 0,
+      "n_channels": 16,
+      "types": {
+        "NIRSCWHBO": 8,
+        "NIRSCWHBR": 8
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 35
+  },
+  "subjects": 35,
+  "subjects_census": "35",
+  "subjects_expected": null,
+  "events_beyond_recording_ok": [],
+  "hours": 19.244,
+  "n_ok": 35,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 107.8,
+  "facts": {
+    "sampling_frequency": {
+      "value": 250,
+      "confidence": "stated"
+    },
+    "device": {
+      "value": "g.tec g.Nautilus fNIRS (8 CW channels)",
+      "confidence": "stated"
+    },
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "stated"
+    },
+    "channel_kinds": {
+      "value": "rows 2-17 OD (ch1 850, ch1 760, ..., ch8 850, ch8 760); rows 18-33 conc (ch1 HbO, ch1 HbR, ..., ch8 HbO, ch8 HbR)",
+      "confidence": "derived-from-data"
+    },
+    "layout": {
+      "value": "rows 18-33 = HbO, HbR per channel 1..8 (channel-major); rows 2-17 = optical density 850, 760 nm per channel; channels 1-4 = T1-T4 with R1, 5-8 = T5-T8 with R2",
+      "confidence": "derived-from-data"
+    },
+    "pairs": {
+      "value": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "confidence": "derived-from-data"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": null,
+        "dpf": null
+      },
+      "confidence": "derived-from-data"
+    },
+    "hb_unit": {
+      "value": "uM",
+      "confidence": "derived-from-data"
+    }
+  }
+}

@@ -75,3 +75,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - Channel pairs (T1-T4 with R1, T5-T8 with R2) and the HbO/HbR row order are derived from the data (see Data provenance); no optode coordinates are converted.
 - p01 starts with zero-valued samples (as recorded).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/doi_10.13026_x3vc-p627/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbr: declared unit implies median SD 0.00371 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e-3); declared unit implies median SD 0.00278 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e-3)); channel layout CONSISTENT, 35 outlier recordings.

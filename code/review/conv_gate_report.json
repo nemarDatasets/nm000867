@@ -1,0 +1,47 @@
+{
+ "id": "doi_10_13026_x3vc_p627",
+ "cid": "doi:10.13026/x3vc-p627",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1051,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 700,
+   "warning:JSON_KEY_RECOMMENDED": 316,
+   "warning:EVENTS_TSV_MISSING": 35
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 35,
+  "ok": 35,
+  "data_exact": 35,
+  "n_times_ok": 35,
+  "time_equal": 35,
+  "mne_ok": 35
+ },
+ "events": {
+  "expected": 0,
+  "tsv": 0,
+  "src_stim_rows": 0,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 181,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 181,
+ "bytes": 2358014904,
+ "subjects": 35,
+ "hours": 19.244,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
