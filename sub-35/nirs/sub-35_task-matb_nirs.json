@@ -1,0 +1,135 @@
+{
+  "TaskName": "matb",
+  "SamplingFrequency": 250.0,
+  "NIRSChannelCount": 16,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 2022.09,
+  "RecordingType": "continuous",
+  "FactsProvenance": {
+    "sampling_frequency": {
+      "Value": 250,
+      "Confidence": "stated",
+      "Source": "https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/ + README.txt",
+      "Quote": "EEG, fNIRS and eye tracking signals were recorded at 250 Hz sampling rate for all participants (p01 to p24)",
+      "Note": "row 1 timestamps step 0.004 s"
+    },
+    "device": {
+      "Value": "g.tec g.Nautilus fNIRS (8 CW channels)",
+      "Confidence": "stated",
+      "Source": "https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/",
+      "Quote": "continuous wave fNIRS at 760 nm and 850 nm wavelengths. Eight fNIRS channels"
+    },
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "PhysioNet page and README of doi:10.13026/x3vc-p627",
+      "Quote": "continuous wave fNIRS at 760 nm and 850 nm wavelengths. Eight fNIRS channels"
+    },
+    "channel_kinds": {
+      "Value": "rows 2-17 OD (ch1 850, ch1 760, ..., ch8 850, ch8 760); rows 18-33 conc (ch1 HbO, ch1 HbR, ..., ch8 HbO, ch8 HbR)",
+      "Confidence": "derived-from-data",
+      "Source": "R6/logs/fb-facts-fl-physio.log (R6/facts/fl/jobs/physio_rows.py)",
+      "Quote": "conc row 18: best pair rows 2,3 R2=1.000000 coefs [0.082 -0.038]; conc row 19: best pair rows 2,3 R2=1.000000 coefs [-0.03 0.057]",
+      "Note": "inverse of coef matrix = implied extinction: OD_a HbO/HbR 1.50 (850 nm Prahl 1.40), OD_b HbR/HbO 2.73 (760 nm Prahl 2.59); alternative order rejected (needs 2.59, got 1.50)"
+    },
+    "layout": {
+      "Value": "rows 18-33 = HbO, HbR per channel 1..8 (channel-major); rows 2-17 = optical density 850, 760 nm per channel; channels 1-4 = T1-T4 with R1, 5-8 = T5-T8 with R2",
+      "Confidence": "derived-from-data",
+      "Source": "regression of concentration rows on OD rows (Jobs fb-facts-fl-physio, fb-facts-fl-physio2; R6/facts/evidence/doi_10_13026_x3vc_p627.md) + sister g.Nautilus release figshare_31771234 data dictionary",
+      "Quote": "each concentration row = 0.0818*OD_a - 0.0384*OD_b (R2 = 1.000000), implied extinction ratios match 850 nm HbO/HbR and 760 nm HbR/HbO"
+    },
+    "pairs": {
+      "Value": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          2
+        ]
+      ],
+      "Confidence": "derived-from-data",
+      "Source": "PhysioNet montage + OD correlation blocks (p17: ch1-4 r 0.99 within vs 0.95-0.98 across) + sister g.Nautilus release figshare_31771234 data_dictionary",
+      "Quote": "Emitters (Light Sources): Fp2 (T1), AFF6 (T2), AF8 (T3), AF4 (T4), Fp1 (T5), AFF5 (T6), AF3 (T7), AF7 (T8) Receivers (Detectors): AF6 (R1), AF5 (R2)",
+      "Note": "source k = Tk, detector 1 = R1 (AF6, right), 2 = R2 (AF5, left)"
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": null,
+        "dpf": null
+      },
+      "Confidence": "derived-from-data",
+      "Source": "test 3",
+      "Quote": "L*DPF ~ 6.0 cm implied",
+      "Note": "not stated"
+    },
+    "hb_unit": {
+      "Value": "uM",
+      "Confidence": "derived-from-data",
+      "Source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md)",
+      "Quote": "T1 (internal recompute) rows 18-33 are an exact linear map of rows 2-17 (R2=1.000000, coefficients = inverse Prahl extinction x L*DPF 6.0 cm): fixes only the ratio of units, both pairs fit. T2 OD rows (p05/p11/p17): cardiac-band p-p 0.52-0.58 (SNR ~6, clear peak) -> as OD a 3.4-3.8x intensity swing per heartbeat (impossible; normal 0.002-0.02 OD), as milli-OD 0.0005-0.0006 OD (plausible, low end); HbO cardiac p-p 0.040-0.045 -> uM 0.04 uM (at the 0.05-0.5 lower bound), mM 40 uM (80x above); HbO range5-95 0.0044-0.0074 -> uM 0.004-0.007 uM (low), mM 4-7 uM (2x above). OD mean ~1.75 fits mOD of a relative reference.",
+      "Note": "Decision uM (medium): the cardiac pulsation, the clearest physiological signal, is impossible in (OD, mM) (80-100x too large) and at the low edge in (mOD, uM); test 1 is unit-ratio invariant, so the decision rests on test 2 with a >10x margin on the cardiac test (slow-wave range points the other way by 2x, but is filter-limited). Conversion still needs a transposed-csv reader (rows = signals)."
+    }
+  }
+}

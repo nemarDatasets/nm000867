@@ -1,0 +1,29 @@
+{
+  "Name": "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "ODbL-1.0",
+  "Authors": [
+    "Roy, Shotabdi",
+    "Nuamah, Joseph"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.13026/x3vc-p627",
+    "https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "bfd3ff0319",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.13026/x3vc-p627",
+      "URL": "https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+}

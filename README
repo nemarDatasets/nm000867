@@ -1,0 +1,77 @@
+# Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience. It comprises electroencephalography, functional near-infrared spectroscopy, electrodermal activity, blood volume pulse, inter-beat intervals, heart rate, and accelerometer [...]
+
+## Source
+
+- Repository: doi (doi:10.13026/x3vc-p627)
+- Dataset DOI: https://doi.org/10.13026/x3vc-p627
+- URL: https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/
+- Creators (repository metadata): Roy, Shotabdi; Nuamah, Joseph
+- Publication year: 2026
+- Licence stated by the source: ODbL-1.0 (https://opendatacommons.org/licenses/odbl/1-0/)
+
+## Contents of this copy
+
+- Recordings converted: 35 of 35 selected (table files in the release); subjects: 35; total duration: 19.244 h.
+- fNIRS recording files found by the census, by format: {}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 281, 'xlsx': 13, 'xyz': 2}. They stay available from the source repository.
+- Tasks (BIDS task labels): matb.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 280, 'NIRSCWHBR': 280}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 35 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 35 of 35 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: hemoglobin unit uM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md))); values unchanged; probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from stated by the data release (PhysioNet page and README of doi:10.13026/x3vc-p627); signals stored one per row in the source csv (rows_csv reader); rows as configured.
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Sampling frequency (Hz) | 250 | https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/ + README.txt | EEG, fNIRS and eye tracking signals were recorded at 250 Hz sampling rate for all participants (p01 to p24) | stated |
+| Device | g.tec g.Nautilus fNIRS (8 CW channels) | https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/ | continuous wave fNIRS at 760 nm and 850 nm wavelengths. Eight fNIRS channels | stated |
+| Wavelengths (nm) | 760, 850 | PhysioNet page and README of doi:10.13026/x3vc-p627 | continuous wave fNIRS at 760 nm and 850 nm wavelengths. Eight fNIRS channels | stated |
+| Channel kinds | rows 2-17 OD (ch1 850, ch1 760, ..., ch8 850, ch8 760); rows 18-33 conc (ch1 ... | R6/logs/fb-facts-fl-physio.log (R6/facts/fl/jobs/physio_rows.py) | conc row 18: best pair rows 2,3 R2=1.000000 coefs [0.082 -0.038]; conc row 19: best pair rows 2,3 R2=1.000000 coefs [-0.03 0.057] | derived-from-data |
+| Channel layout | rows 18-33 = HbO, HbR per channel 1..8 (channel-major); rows 2-17 = optical d... | regression of concentration rows on OD rows (Jobs fb-facts-fl-physio, fb-facts-fl-physio2; R6/facts/evidence/doi_10_13026_x3vc_p627.md) + sister g.Nautilus r... | each concentration row = 0.0818*OD_a - 0.0384*OD_b (R2 = 1.000000), implied extinction ratios match 850 nm HbO/HbR and 760 nm HbR/HbO | derived-from-data |
+| pairs | [1, 1], [1, 1], [2, 1], [2, 1], [3, 1], [3, 1], [4, 1], [4, 1], [5, 2], [5, 2... | PhysioNet montage + OD correlation blocks (p17: ch1-4 r 0.99 within vs 0.95-0.98 across) + sister g.Nautilus release figshare_31771234 data_dictionary | Emitters (Light Sources): Fp2 (T1), AFF6 (T2), AF8 (T3), AF4 (T4), Fp1 (T5), AFF5 (T6), AF3 (T7), AF7 (T8) Receivers (Detectors): AF6 (R1), AF5 (R2) | derived-from-data |
+| Path length | sd_distance_mm=None; dpf=None | test 3 | L*DPF ~ 6.0 cm implied | derived-from-data |
+| Hemoglobin unit | uM | test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md) | T1 (internal recompute) rows 18-33 are an exact linear map of rows 2-17 (R2=1.000000, coefficients = inverse Prahl extinction x L*DPF 6.0 cm): fixes only the ratio of units, both pairs fit. T2 OD rows (p05/p11/p17): cardiac-band p-p 0.52-0.58 (SNR ~6, clear peak) -> as OD a 3.4-3.8x intensity swing per heartbeat (impossible; normal 0.002-0.02 OD), as milli-OD 0.0005-0.0006 OD (plausible, low en... | derived-from-data |
+
+- Flag: Channel kinds, Channel layout, pairs, Path length, Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Sampling frequency (Hz): row 1 timestamps step 0.004 s
+- Channel kinds: inverse of coef matrix = implied extinction: OD_a HbO/HbR 1.50 (850 nm Prahl 1.40), OD_b HbR/HbO 2.73 (760 nm Prahl 2.59); alternative order rejected (needs 2.59, got 1.50)
+- pairs: source k = Tk, detector 1 = R1 (AF6, right), 2 = R2 (AF5, left)
+- Path length: not stated
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (d) montage / 10-10 names only.
+
+## Events
+
+- 0 events over all runs.
+- The fNIRS files of this release carry no event markers.
+
+## Known gaps
+
+- no associated paper identified.
+- Rows 2-17 (optical density, 850/760 nm; units milli-OD by the data test) and the EEG/eye rows 34-74 of the csv files are not converted; only HbO/HbR (rows 18-33) are.
+- The event markers and condition transitions of the release are not converted.
+- Channel pairs (T1-T4 with R1, T5-T8 with R2) and the HbO/HbR row order are derived from the data (see Data provenance); no optode coordinates are converted.
+- p01 starts with zero-valued samples (as recorded).
+
