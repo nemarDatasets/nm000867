@@ -123,6 +123,29 @@
       "source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/doi_10_13026_x3vc_p627.md)",
       "quote": "T1 (internal recompute) rows 18-33 are an exact linear map of rows 2-17 (R2=1.000000, coefficients = inverse Prahl extinction x L*DPF 6.0 cm): fixes only the ratio of units, both pairs fit. T2 OD rows (p05/p11/p17): cardiac-band p-p 0.52-0.58 (SNR ~6, clear peak) -> as OD a 3.4-3.8x intensity swing per heartbeat (impossible; normal 0.002-0.02 OD), as milli-OD 0.0005-0.0006 OD (plausible, low end); HbO cardiac p-p 0.040-0.045 -> uM 0.04 uM (at the 0.05-0.5 lower bound), mM 40 uM (80x above); HbO range5-95 0.0044-0.0074 -> uM 0.004-0.007 uM (low), mM 4-7 uM (2x above). OD mean ~1.75 fits mOD of a relative reference.",
       "note": "Decision uM (medium): the cardiac pulsation, the clearest physiological signal, is impossible in (OD, mM) (80-100x too large) and at the low edge in (mOD, uM); test 1 is unit-ratio invariant, so the decision rests on test 2 with a >10x margin on the cardiac test (slow-wave range points the other way by 2x, but is filter-limited). Conversion still needs a transposed-csv reader (rows = signals)."
+    },
+    "device.sampling_rate_hz": {
+      "value": 250,
+      "confidence": "stated",
+      "source": "repository record doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 25 (paper/report match 2026-11-08)",
+      "quote": "EEG/fNIRS/Eye tracking (p01–p24): 250 Hz",
+      "note": "paper/report match verdict agree: the deposited data agree (the README gives one 250 Hz rate for the combined EEG/fNIRS/eye-tracking stream of p01-p24)"
+    },
+    "placement.regions": {
+      "value": [
+        "frontal region"
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "fNIRS_frontal.xyz # 3D coordinates for fNIRS optodes (frontal region)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 35,
+      "confidence": "stated",
+      "source": "repository record doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 32 (paper/report match 2026-11-08)",
+      "quote": "Sample size: The dataset includes 35 participants, ideal for exploratory or pilot studies.",
+      "note": "paper/report match verdict agree: the deposited data agree"
     }
   },
   "confidence_classes": {

@@ -1,0 +1,120 @@
+# Plain text of the repository record: Roy, Shotabdi (first author) (2026). Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction. https://doi.org/10.13026/x3vc-p627
+# Source of this copy: https://api.datacite.org/dois/10.13026%2Fx3vc-p627 (1.0.0), retrieved 2026-11-08T15:32:06Z; source sha256 87504d8d2d2e501d3b7e63def01c68f758df32d256a2e8afdbf99d9b180e7eb8.
+# Licence of this copy: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction
+
+Creators: Roy, Shotabdi; Nuamah, Joseph
+
+Publisher: PhysioNet; publication year 2026; DOI 10.13026/x3vc-p627; version 1.0.0
+
+## record > description (Abstract)
+
+This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience. It comprises electroencephalography, functional near-infrared spectroscopy, electrodermal activity, blood volume pulse, inter-beat intervals, heart rate, and accelerometer readings from 35 participants engaged in a computer-based task under stress. The experimental design consisted of six sequential phases: Resting Baseline, Working Baseline, Stress 1, Recovery 1, Stress 2, and Recovery 2. Event markers were synchronized across all modalities to track transitions between task conditions. Additionally, subjective resilience was assessed using the 10-item Connor-Davidson Resilience Scale. The dataset also includes demographic variables such as age, gender, and ethnic background. This dataset is valuable for research on stress resilience, neuroergonomics, and machine learning applications in human factors. Researchers can utilize the data to analyze neural and physiological responses to stress, develop predictive models, and evaluate adaptive training strategies. By making this dataset publicly available, we aim to support reproducibility, interdisciplinary collaboration, and advancements in neuroergonomics.
+
+## record > related identifiers
+
+IsVersionOf DOI 10.13026/9m4y-3n35
+
+## attached document README.txt > README.txt
+
+Title: Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction
+
+Description: This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience during a computer-based task. The dataset includes electroencephalography (EEG), functional near-infrared spectroscopy (fNIRS), electrodermal activity (EDA), blood volume pulse (BVP), inter-beat intervals (IBI), heart rate (HR), accelerometer (ACC) data, and eye-tracking measurements.
+
+During the experiment, participants performed tasks using the Multi-Attribute Task Battery-II (MATB-II), a validated human performance and cognitive workload assessment tool.
+
+Study Protocol: Participants completed the following six sequential conditions (total ~31 minutes):
+
+Resting Baseline (1 min)
+
+Working Baseline (6 min) – RESMAN task only
+
+Stress 1 (6 min) – RESMAN + COMMS tasks
+
+Recovery 1 (6 min) – RESMAN only
+
+Stress 2 (6 min) – RESMAN + COMMS
+
+Recovery 2 (6 min) – RESMAN only
+
+This dataset includes event markers synchronized across all modalities to track task condition transitions. Additionally, subjective resilience was assessed using the 10-item Connor-Davidson Resilience Scale (CD-RISC), and demographic variables such as age, gender, and ethnic background were recorded.
+
+Folder Structure: /StressResilience_Dataset/ │ ├── demographicCDrisk.csv # Demographics + CD-RISC resilience scores ├── EEG_32_Channel_mapping.xyz # 3D EEG electrode coordinates (10-20 system) ├── fNIRS_frontal.xyz # 3D coordinates for fNIRS optodes (frontal region) │ ├── MATB-II/ # Task performance data (fuel levels) │ ├── p01resman.csv │ ├── ... │ ├── PPG/ # Empatica E4 physiological recordings │ ├── p01/ │ │ ├── ACC.csv # 3-axis accelerometer (X, Y, Z) │ │ ├── BVP.csv # Blood volume pulse (PPG signal) │ │ ├── EDA.csv # Electrodermal activity │ │ ├── HR.csv # Heart rate (BPM) │ │ ├── IBI.csv # Inter-beat intervals (s) │ │ ├── TEMP.csv # Skin temperature (°C) │ │ ├── tags.csv # Event marker (Working Baseline start) │ │ └── info.txt # Session metadata (Unix start time, device info) │ ├── ... │ ├── EEGfNIRSeye_p1-p15.zip # EEG, fNIRS, eye tracking data for p01–p15 ├── EEGfNIRSeye_p16-p25.zip # EEG, fNIRS, eye tracking data for p16–p25 ├── EEGfNIRSeye_p26-p37.zip # EEG, fNIRS, eye tracking data for p26–p37 │ └── README.txt # Dataset overview and usage instructions (this file)
+
+Data Access & Usage Notes:
+
+Each participant’s data is organized by subject ID (e.g., p01, p02, ...).
+
+EEG, fNIRS, and eye-tracking data are stored in .csv format within the zipped folders and contain 74 rows of synchronized recordings per sample.
+
+Empatica E4 data (PPG) is stored in separate participant folders under /PPG/.
+
+Task performance is logged in the /MATB-II/ folder.
+
+Use the provided .xyz files for sensor localization and topographical analysis.
+
+Note: Event markers are provided every 6 minutes to align the recordings with the six task conditions. Some participants may have additional/missing markers due to recording anomalies, which are documented in the notes.
+
+Sampling Rates:
+
+EEG/fNIRS/Eye tracking (p01–p24): 250 Hz
+
+Eye tracking only (p25–p37): 50 Hz (separately recorded using Tobii Glasses)
+
+Applications:
+
+The dataset can be used for neuroergonomics research, machine learning applications in stress resilience modeling, and human factors studies. Researchers can leverage this dataset to analyze neural and physiological responses under stress, develop predictive models, and evaluate adaptive training interventions.
+
+Limitations:
+
+Eye-tracking desynchronization: For p25–p37, eye data is asynchronous with EEG/fNIRS.
+
+No starter code provided: Preprocessing or analysis scripts are not included but can be requested from the authors.
+
+Sample size: The dataset includes 35 participants, ideal for exploratory or pilot studies.
+
+Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University. All participants provided written informed consent.
+
+Contact: For questions or collaboration inquiries, contact Dr. Joseph Nuamah ([screened]).
+
+By making this dataset publicly available, we aim to support reproducibility, interdisciplinary collaboration, and advancements in stress resilience research.
+
+## attached document PPG/p01/info.txt > info.txt
+
+.csv files in this archive are in the following format: The first row is the initial time of the session expressed as unix timestamp in UTC. The second row is the sample rate expressed in Hz.
+
+TEMP.csv Data from temperature sensor expressed degrees on the Celsius (°C) scale.
+
+EDA.csv Data from the electrodermal activity sensor expressed as microsiemens (μS).
+
+BVP.csv Data from photoplethysmograph.
+
+ACC.csv Data from 3-axis accelerometer sensor. The accelerometer is configured to measure acceleration in the range [-2g, 2g]. Therefore the unit in this file is 1/64g. Data from x, y, and z axis are respectively in first, second, and third column.
+
+IBI.csv Time between individuals heart beats extracted from the BVP signal. No sample rate is needed for this file. The first column is the time (respect to the initial time) of the detected inter-beat interval expressed in seconds (s). The second column is the duration in seconds (s) of the detected inter-beat interval (i.e., the distance in seconds from the previous beat).
+
+HR.csv Average heart rate extracted from the BVP signal.The first row is the initial time of the session expressed as unix timestamp in UTC. The second row is the sample rate expressed in Hz.
+
+tags.csv Event mark times. Each row corresponds to a physical button press on the device; the same time as the status LED is first illuminated. The time is expressed as a unix timestamp in UTC and it is synchronized with initial time of the session indicated in the related data files from the corresponding session.
+
+## attached document PPG/p02/info.txt > info.txt
+
+.csv files in this archive are in the following format: The first row is the initial time of the session expressed as unix timestamp in UTC. The second row is the sample rate expressed in Hz.
+
+TEMP.csv Data from temperature sensor expressed degrees on the Celsius (°C) scale.
+
+EDA.csv Data from the electrodermal activity sensor expressed as microsiemens (μS).
+
+BVP.csv Data from photoplethysmograph.
+
+ACC.csv Data from 3-axis accelerometer sensor. The accelerometer is configured to measure acceleration in the range [-2g, 2g]. Therefore the unit in this file is 1/64g. Data from x, y, and z axis are respectively in first, second, and third column.
+
+IBI.csv Time between individuals heart beats extracted from the BVP signal. No sample rate is needed for this file. The first column is the time (respect to the initial time) of the detected inter-beat interval expressed in seconds (s). The second column is the duration in seconds (s) of the detected inter-beat interval (i.e., the distance in seconds from the previous beat).
+
+HR.csv Average heart rate extracted from the BVP signal.The first row is the initial time of the session expressed as unix timestamp in UTC. The second row is the sample rate expressed in Hz.
+
+tags.csv Event mark times. Each row corresponds to a physical button press on the device; the same time as the status LED is first illuminated. The time is expressed as a unix timestamp in UTC and it is synchronized with initial time of the session indicated in the related data files from the corresponding session.

@@ -81,3 +81,15 @@ Acquisition facts that the recording files do not state, with where each value c
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbr: declared unit implies median SD 0.00371 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e-3); declared unit implies median SD 0.00278 uM (outside 0.005-50.0 uM); magnitudes fit mM (scaling factor ~1e-3)); channel layout CONSISTENT, 35 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Roy, Shotabdi (first author) (2026). Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction. https://doi.org/10.13026/x3vc-p627
+- Association with this dataset: no-paper (data statement: only the PhysioNet record and its README (no article text) / deposit ReferencesAndLinks https://doi.org/10.13026/x3vc-p627 (PhysioNet neuro-stre [...]; N: 35 participants / deposit 35 sub-* folders, 35 recordings; task: MATB-II task conditions (six sequential conditions, ~31 min) / deposit TaskName matb; authors: PhysioNet record by Roy S, Nuamah J / deposit Authors: Roy, Shotabdi; Nuamah, Joseph; dates: PhysioNet 2026, version 1.0.0 / deposit x3vc-p627).
+- Checked against this deposit at commit 2dd17965611e (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.13026_x3vc-p627.txt (CC0; see sourcedata/paper/LICENSE.txt).
+- Agrees (2): device.sampling_rate_hz (250); participants.n (35).
+- Filled in from the repository record (1): EthicsApprovals = Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University. in dataset_description.json (doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 33).
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (frontal region).
+- Disagrees (0): nothing.
+- Ethics (repository record): "Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University." (doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 33); consent: "All participants provided written informed consent.".

@@ -25,5 +25,8 @@
       "URL": "https://physionet.org/content/neuro-stress-resilience-hci/1.0.0/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "EthicsApprovals": [
+    "Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University."
+  ]
 }
