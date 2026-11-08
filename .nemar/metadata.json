@@ -1,45 +1,15 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)",
+  "description": "This dataset contains fNIRS recordings from 35 participants performing a multi-attribute task battery (MATB) to study stress resilience during human-computer interaction. The original release also includes EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer signals. This copy is a BIDS-NIRS conversion of the PhysioNet release, retaining the hemoglobin concentration (HbO/HbR) channels in SNIRF format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS system (8 channels, 760 and 850 nm wavelengths) at 250 Hz while participants performed the MATB task. Hemoglobin concentration signals (HbO/HbR) were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "ODbL-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Roy, Shotabdi": {},
     "Nuamah, Joseph": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.13026/x3vc-p627",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000867",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000867",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)",
-  "license": "ODbL-1.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "resource_type_specific": "fNIRS Dataset",
-  "sizes": [
-    "2.20 GB (36 files)"
-  ],
-  "formats": [
-    ".json",
-    ".snirf",
-    ".tsv"
-  ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings (HbO and HbR) from 35 participants performing a multi-attribute task battery (MATB) during human-computer interaction. It was collected to study stress resilience alongside other physiological signals. This copy is a BIDS-NIRS (SNIRF) conversion of the public PhysioNet release, covering about 19.2 hours of recording.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS system (8 channels, 760 and 850 nm) at 250 Hz. Hemoglobin concentration tables were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
   "keywords": [
     {
       "term": "fNIRS"
@@ -57,8 +27,48 @@
       "term": "multi-attribute task battery"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
-  "source_hash": "6c3eb1a3775d36aa2d5fce4916d49a04c02be534a1538d28f1418160d1d1533e"
+  "related_identifiers": [
+    {
+      "identifier": "10.13026/x3vc-p627",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000867",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000867",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "21.25 GB (375 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".xlsx",
+    ".xyz"
+  ],
+  "source_hash": "a9e47b35cea3d88a3f8fa570229b03f3d10219c1206e9aa29bd2e3cdc0038656"
 }
