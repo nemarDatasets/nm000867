@@ -93,3 +93,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (1): placement.regions (frontal region).
 - Disagrees (0): nothing.
 - Ethics (repository record): "Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University." (doi:10.13026/x3vc-p627, attached document README.txt > README.txt, paragraph 33); consent: "All participants provided written informed consent.".
+
+## Known issues
+
+- Haemoglobin scale (OmniNIRS deposit check, 2026-11-12): the release (its README.txt and the PhysioNet project page) does not state the unit of the HbO/HbR values; the unit uM in the SNIRF dataUnit and channels.tsv was derived from the data (see Data provenance). In that unit the median per-channel SD over 35 of 35 recordings (0.01 Hz high-pass) is 0.0585 µM for HbO (0.0117-0.0656 µM, 10th-90th percentile) and 0.00476 µM for HbR, at or below the low end of the 0.05-5 µM of most fNIRS datasets of this collection. No unit was changed; the values are kept as released.
