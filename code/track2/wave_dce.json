@@ -1,0 +1,46 @@
+{
+ "base": "61629586a928aaa4b26cdd1f991c1156ce6b1938",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "E": {
+   "base": "61629586a928",
+   "json_sha256": "ef05733fdfd17ea7046f4d00b5e795422fb84f3a7ce4a4f255f1841da7ee1744",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants_units_fmt_1112/nm000867.tsv",
+   "ready_sha256": "3c62344d7a85e75ce8bc93ff511bf89816f98055ce1f40cb24948c922f54bc9f",
+   "tsv_sha256": "0ccc95e8bba4098d54aa34cf3900851250b529dd9d07696288c094c4231e41df"
+  }
+ },
+ "payloads_added": [
+  "E"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "E": {
+   "cells_filled": 0,
+   "cells_in_new_columns": 105,
+   "columns_added": [
+    "sex",
+    "age_range",
+    "cd_risc_score"
+   ],
+   "columns_filled": [],
+   "deposit_ids": 35,
+   "described": [
+    "age_range",
+    "cd_risc_score",
+    "sex"
+   ],
+   "description_keys_dropped_not_strict_json": [],
+   "existing_column_descriptions": [],
+   "existing_differs": 0,
+   "participants_json": "descriptions added",
+   "payload_base": "61629586a928aaa4b26cdd1f991c1156ce6b1938",
+   "payload_ids": 35,
+   "status": "added",
+   "subkeys_added": [],
+   "tsv_changed": true
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
