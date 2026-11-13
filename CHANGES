@@ -1,3 +1,6 @@
+1.0.5
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.4
   - README Known issues: the haemoglobin unit uM was derived from the data, not stated by the release; the observed scale in that unit is stated (unit and values unchanged).
 

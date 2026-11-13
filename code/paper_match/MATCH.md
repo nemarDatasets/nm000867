@@ -2,7 +2,7 @@
 
 - Repository record: Roy, Shotabdi (first author) (2026). Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction. https://doi.org/10.13026/x3vc-p627
 - Association: no-paper (data statement: only the PhysioNet record and its README (no article text) / deposit ReferencesAndLinks https://doi.org/10.13026/x3vc-p627 (PhysioNet neuro-stre [...]; N: 35 participants / deposit 35 sub-* folders, 35 recordings; task: MATB-II task conditions (six sequential conditions, ~31 min) / deposit TaskName matb; authors: PhysioNet record by Roy S, Nuamah J / deposit Authors: Roy, Shotabdi; Nuamah, Joseph; dates: PhysioNet 2026, version 1.0.0 / deposit x3vc-p627).
-- Match made by the facts lane against commit 2dd17965611e1c93d8330b8b71ac6642a1f62acd; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 2dd17965611e of this dataset.
 - Licence of the copy used: CC0.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
