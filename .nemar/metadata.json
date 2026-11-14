@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)",
-  "description": "This dataset contains fNIRS recordings from 35 participants performing a multi-attribute task battery (MATB) to study stress resilience during human-computer interaction. The original release also includes EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer signals. This copy is a BIDS-NIRS conversion of the PhysioNet release, retaining the hemoglobin concentration (HbO/HbR) channels in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS system (8 channels, 760 and 850 nm wavelengths) at 250 Hz while participants performed the MATB task. Hemoglobin concentration signals (HbO/HbR) were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
+  "description": "Multimodal neurophysiological and physiological recordings collected to study stress resilience during human-computer interaction in a multitasking (MATB) task. The release includes fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data. This copy is a BIDS-NIRS conversion of the hemoglobin (HbO/HbR) signals from 35 participants, about 19.2 hours in total.",
+  "methods_description": "Continuous-wave fNIRS (g.tec g.Nautilus, 8 channels, 760 and 850 nm) was recorded at 250 Hz alongside EEG and eye tracking during the MATB task. HbO/HbR tables were converted to SNIRF without filtering or resampling.",
   "license": "ODbL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,21 +15,24 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
+      "term": "Eye Tracking"
+    },
+    {
       "term": "stress resilience"
+    },
+    {
+      "term": "multitasking"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "multi-attribute task battery"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Galvanic Skin Response",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
     }
   ],
   "related_identifiers": [
@@ -70,5 +73,5 @@
     ".xlsx",
     ".xyz"
   ],
-  "source_hash": "a9e47b35cea3d88a3f8fa570229b03f3d10219c1206e9aa29bd2e3cdc0038656"
+  "source_hash": "18044d95087f493f96c17ac36062139a33e592b607e21c1ce42d163813cbeb62"
 }
