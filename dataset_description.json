@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)",
+  "Name": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "ODbL-1.0",
@@ -15,7 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "bfd3ff0319",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000867/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
