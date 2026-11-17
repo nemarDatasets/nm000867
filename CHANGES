@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)" (was "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
