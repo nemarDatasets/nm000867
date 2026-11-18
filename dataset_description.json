@@ -28,5 +28,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "EthicsApprovals": [
     "Ethics Statement: This study was approved by the Institutional Review Board (IRB) at Oklahoma State University."
-  ]
+  ],
+  "Version": "1.0.9"
 }
