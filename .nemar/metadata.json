@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
-  "description": "Multimodal neurophysiological and physiological recordings collected to study stress resilience during human-computer interaction in a multitasking (MATB) task. The release includes fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data. This copy is a BIDS-NIRS conversion of the hemoglobin (HbO/HbR) signals from 35 participants, about 19.2 hours in total.",
-  "methods_description": "Continuous-wave fNIRS (g.tec g.Nautilus, 8 channels, 760 and 850 nm) was recorded at 250 Hz alongside EEG and eye tracking during the MATB task. HbO/HbR tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction, with participants performing a multitasking (MATB) task. Modalities include continuous-wave fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion. This copy is a BIDS-NIRS conversion (SNIRF) of the hemoglobin concentration (HbO/HbR) signals from 35 participants, totaling about 19 hours of recording.",
+  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz, alongside EEG and eye tracking. Hemoglobin concentration tables from the source release were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "ODbL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,21 +18,19 @@
       "term": "EEG"
     },
     {
-      "term": "Eye Tracking"
-    },
-    {
       "term": "stress resilience"
-    },
-    {
-      "term": "multitasking"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
+      "term": "multitasking"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "electrodermal activity"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".xlsx",
     ".xyz"
   ],
-  "source_hash": "18044d95087f493f96c17ac36062139a33e592b607e21c1ce42d163813cbeb62"
+  "source_hash": "cba515ec6e3895dcc23dd27133720be14abb6a2fde77ba599bc2311bffe8d714"
 }
