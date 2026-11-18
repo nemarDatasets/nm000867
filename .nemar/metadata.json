@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
-  "description": "This dataset contains multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction, with participants performing a multitasking (MATB) task. Modalities include continuous-wave fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion. This copy is a BIDS-NIRS conversion (SNIRF) of the hemoglobin concentration (HbO/HbR) signals from 35 participants, totaling about 19 hours of recording.",
-  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz, alongside EEG and eye tracking. Hemoglobin concentration tables from the source release were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction in a multitasking (MATB) setting. The original release includes fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data from 35 participants. This copy contains the hemoglobin (HbO/HbR) concentration signals from continuous-wave fNIRS (760 and 850 nm, 8 channels) converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS device (8 channels, 760 and 850 nm) at 250 Hz while participants performed a multitasking (MATB) task. Hemoglobin concentration tables from the release were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "ODbL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -71,5 +71,5 @@
     ".xlsx",
     ".xyz"
   ],
-  "source_hash": "cba515ec6e3895dcc23dd27133720be14abb6a2fde77ba599bc2311bffe8d714"
+  "source_hash": "97df9596ec1382f800ddaa33d3be291ca4273962a4cbfa0fdd8284a9946394bc"
 }
