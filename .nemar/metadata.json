@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
-  "description": "This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction in a multitasking (MATB) setting. The original release includes fNIRS, EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data from 35 participants. This copy contains the hemoglobin (HbO/HbR) concentration signals from continuous-wave fNIRS (760 and 850 nm, 8 channels) converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS device (8 channels, 760 and 850 nm) at 250 Hz while participants performed a multitasking (MATB) task. Hemoglobin concentration tables from the release were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction, using a multitasking paradigm (MATB). This BIDS-NIRS copy contains continuous-wave fNIRS hemoglobin concentration signals (HbO/HbR) from 35 participants, about 19.2 hours in total. The original release also includes EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS system (8 channels, 760 and 850 nm wavelengths) at 250 Hz while participants performed a multitasking task. Hemoglobin concentration tables were converted to SNIRF 1.1 and organized in BIDS-NIRS without filtering or resampling.",
   "license": "ODbL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,10 +27,10 @@
       "term": "multitasking"
     },
     {
-      "term": "eye tracking"
+      "term": "electrodermal activity"
     },
     {
-      "term": "electrodermal activity"
+      "term": "eye tracking"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".xlsx",
     ".xyz"
   ],
-  "source_hash": "97df9596ec1382f800ddaa33d3be291ca4273962a4cbfa0fdd8284a9946394bc"
+  "source_hash": "98a11a55e319a83879e69e601a27f28bfd23ae314da4afae3e835490b0871f6b"
 }
