@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
-  "description": "This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction, using a multitasking paradigm (MATB). This BIDS-NIRS copy contains continuous-wave fNIRS hemoglobin concentration signals (HbO/HbR) from 35 participants, about 19.2 hours in total. The original release also includes EEG, eye tracking, electrodermal activity, photoplethysmography, temperature and motion data.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS system (8 channels, 760 and 850 nm wavelengths) at 250 Hz while participants performed a multitasking task. Hemoglobin concentration tables were converted to SNIRF 1.1 and organized in BIDS-NIRS without filtering or resampling.",
+  "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)",
+  "description": "This dataset contains fNIRS recordings from 35 participants performing a multi-attribute task battery (MATB) to study stress resilience during human-computer interaction. It is a BIDS-NIRS (SNIRF) conversion of a public PhysioNet release that also includes EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer signals. This copy contains only the hemoglobin (HbO/HbR) concentration signals from 8 continuous-wave channels recorded at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus fNIRS device (8 channels, 760 and 850 nm) at 250 Hz during the MATB task. Hemoglobin concentration tables were converted to SNIRF 1.1 without filtering, resampling or rescaling. The study was approved by the Institutional Review Board at Oklahoma State University.",
   "license": "ODbL-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,22 +15,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
-    },
-    {
       "term": "stress resilience"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "multitasking"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "electrodermal activity"
+      "term": "multi-attribute task battery"
     },
     {
-      "term": "eye tracking"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,7 +68,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
-    ".xyz"
+    ".xyz",
+    ".yml"
   ],
-  "source_hash": "98a11a55e319a83879e69e601a27f28bfd23ae314da4afae3e835490b0871f6b"
+  "source_hash": "2037c37c8b524fec4e347df863fb84a6480f52a88ed55d4c7422095788bde873"
 }
