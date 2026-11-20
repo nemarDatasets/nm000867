@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)",
+  "Name": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "ODbL-1.0",
