@@ -1,7 +1,9 @@
 # Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables.
 ## Original description (repository metadata, shortened)
 
 This dataset provides multimodal neurophysiological and physiological recordings collected to investigate stress resilience. It comprises electroencephalography, functional near-infrared spectroscopy, electrodermal activity, blood volume pulse, inter-beat intervals, heart rate, and accelerometer [...]
