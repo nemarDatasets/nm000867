@@ -131,5 +131,6 @@
       "Quote": "T1 (internal recompute) rows 18-33 are an exact linear map of rows 2-17 (R2=1.000000, coefficients = inverse Prahl extinction x L*DPF 6.0 cm): fixes only the ratio of units, both pairs fit. T2 OD rows (p05/p11/p17): cardiac-band p-p 0.52-0.58 (SNR ~6, clear peak) -> as OD a 3.4-3.8x intensity swing per heartbeat (impossible; normal 0.002-0.02 OD), as milli-OD 0.0005-0.0006 OD (plausible, low end); HbO cardiac p-p 0.040-0.045 -> uM 0.04 uM (at the 0.05-0.5 lower bound), mM 40 uM (80x above); HbO range5-95 0.0044-0.0074 -> uM 0.004-0.007 uM (low), mM 4-7 uM (2x above). OD mean ~1.75 fits mOD of a relative reference.",
       "Note": "Decision uM (medium): the cardiac pulsation, the clearest physiological signal, is impossible in (OD, mM) (80-100x too large) and at the low edge in (mOD, uM); test 1 is unit-ratio invariant, so the decision rests on test 2 with a >10x margin on the cardiac test (slow-wave range points the other way by 2x, but is filter-limited). Conversion still needs a transposed-csv reader (rows = signals)."
     }
-  }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
