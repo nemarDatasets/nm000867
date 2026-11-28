@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public PhysioNet release of continuous-wave fNIRS recordings collected to study stress resilience during human-computer interaction. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing a multi-attribute task battery (MATB), recorded with an 8-channel g.tec g.Nautilus fNIRS system at 760 and 850 nm. The original release also includes EEG, electrodermal activity, blood volume pulse, heart rate, and accelerometer signals, which are not converted here.",
-  "methods_description": "fNIRS was recorded with a continuous-wave g.tec g.Nautilus system (8 channels, 760 and 850 nm) at 250 Hz while participants performed the MATB task. The released HbO/HbR tables were converted unchanged to SNIRF 1.1 and organized in BIDS 1.10.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public PhysioNet release of functional near-infrared spectroscopy recordings collected to study stress resilience during human-computer interaction. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing a MATB task (about 19 hours in total), recorded with an 8-channel continuous-wave fNIRS system at 760 and 850 nm. The original release also includes EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer data, which are not converted here.",
+  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz while participants performed a multi-attribute task battery (MATB). Haemoglobin concentration tables (HbO/HbR) from the release were converted unchanged to SNIRF 1.1 and organized in BIDS 1.10.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,15 @@
       "term": "human-computer interaction"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "multi-attribute task battery"
     },
     {
-      "term": "Psychological Stress"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "b4f8a63e19d8c04882cd59077ff08e2b631782016237c3487e15545ccc993f3d"
+  "source_hash": "06505934371c47b0d4762dbd4d6bdf6399697f312087e4b89401f5ba7810296f"
 }
