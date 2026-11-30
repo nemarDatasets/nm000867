@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public PhysioNet release of functional near-infrared spectroscopy recordings collected to study stress resilience during human-computer interaction. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing a MATB task (about 19 hours in total), recorded with an 8-channel continuous-wave fNIRS system at 760 and 850 nm. The original release also includes EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer data, which are not converted here.",
-  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz while participants performed a multi-attribute task battery (MATB). Haemoglobin concentration tables (HbO/HbR) from the release were converted unchanged to SNIRF 1.1 and organized in BIDS 1.10.",
+  "description": "This dataset is a BIDS-NIRS conversion of a public PhysioNet release of fNIRS recordings collected to study stress resilience during human-computer interaction. It contains oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing a multi-attribute task battery (MATB), recorded with an 8-channel continuous-wave fNIRS system at 760 and 850 nm. The original release also included EEG, electrodermal activity, blood volume pulse, heart rate and accelerometer data, but only the haemoglobin tables were converted here.",
+  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz while participants performed the MATB task. Released HbO/HbR concentration tables were converted unchanged to SNIRF 1.1 and BIDS-NIRS, with no filtering, resampling or rescaling.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,7 +21,10 @@
       "term": "human-computer interaction"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "Fetal Hemoglobin",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005319"
     },
     {
       "term": "multi-attribute task battery"
@@ -55,7 +58,7 @@
     "nirs"
   ],
   "sizes": [
-    "21.25 GB (375 files)"
+    "23.45 GB (410 files)"
   ],
   "formats": [
     ".csv",
@@ -71,5 +74,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "06505934371c47b0d4762dbd4d6bdf6399697f312087e4b89401f5ba7810296f"
+  "source_hash": "e712b6d966705223fc6ced13bf9783e3e6d174e6b7f23fca56ed1fa6827d0651"
 }
