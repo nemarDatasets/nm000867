@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing a multi-attribute task battery (MATB) during human-computer interaction. It was collected to investigate stress resilience as part of a multimodal neurophysiological collection that also included EEG, electrodermal activity, blood volume pulse and eye tracking. This copy is a BIDS-NIRS (SNIRF) conversion of the public PhysioNet release, with the released HbO/HbR values left unchanged.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus system (8 channels, 760 and 850 nm wavelengths) at 250 Hz. The release provides HbO and HbR concentration changes, which were converted unchanged from signal tables to SNIRF 1.1. No optode positions or event markers are included.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings of oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 35 participants. The recordings were collected during a human-computer interaction task (MATB) to investigate stress resilience. It is a BIDS-NIRS (SNIRF) conversion of the public PhysioNet release, which also contains EEG, electrodermal activity, blood volume pulse and eye-tracking data.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus system (8 channels, 760 and 850 nm wavelengths) at 250 Hz during a multi-attribute task battery (MATB). The released HbO/HbR concentration values were converted unchanged to SNIRF 1.1. Optical density rows, EEG, eye-tracking rows and event markers were not converted.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,18 @@
       "term": "human-computer interaction"
     },
     {
-      "term": "hemoglobin"
+      "term": "Fetal Hemoglobin",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005319"
     },
     {
       "term": "multi-attribute task battery"
     },
     {
-      "term": "Psychological Stress"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -59,7 +64,6 @@
     ".csv",
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -69,5 +73,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "4357d514799a2e420d61e8ea4f26602d54e8f6a501244d68ca14233287034d09"
+  "source_hash": "de58aa8b310aa4fe848ada6a99e3abc1f19ded5e0c3a534e7ae701d266dc2f12"
 }
