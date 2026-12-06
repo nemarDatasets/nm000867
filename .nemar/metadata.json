@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction",
-  "description": "This dataset contains multimodal neurophysiological and physiological recordings collected to study stress resilience during human-computer interaction. Modalities include EEG, fNIRS, electrodermal activity, blood volume pulse, inter-beat intervals, heart rate and accelerometer data. This NEMAR copy converts the fNIRS hemoglobin concentration signals (HbO and HbR) from 35 participants performing a multi-attribute task battery (MATB) to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus system (8 channels, 760 and 850 nm wavelengths) at 250 Hz. The release provides HbO and HbR concentration changes. They were converted unchanged to SNIRF 1.1, with no filtering, resampling or rescaling.",
+  "description": "This dataset contains multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction. This NEMAR copy provides the functional near-infrared spectroscopy component, as oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing the MATB task. The data are converted to BIDS-NIRS (SNIRF) without altering the released signal values.",
+  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz. The released HbO and HbR concentration tables were converted unchanged to SNIRF 1.1 and BIDS 1.10, and the converted files were checked against the source samples, time vectors and channel lists.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,18 +21,16 @@
       "term": "human-computer interaction"
     },
     {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "multi-attribute task battery"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Hemoglobins",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     },
     {
-      "term": "Psychological Stress"
+      "term": "multimodal physiological recording"
+    },
+    {
+      "term": "MATB task"
     }
   ],
   "related_identifiers": [
@@ -72,5 +70,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "2e272360c912bfba413ba2860975ff42c549e3ab5c6809f7bcd455ac1aa3e3b2"
+  "source_hash": "f7d9fa98d33337f5b910a3b235328e805619db28a957965d8dd6bffcf020375f"
 }
