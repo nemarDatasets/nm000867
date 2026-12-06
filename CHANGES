@@ -1,3 +1,9 @@
+1.0.17 2026-12-06
+  - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
+  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+
 1.0.16 2026-12-02
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
@@ -27,7 +33,7 @@
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
 1.0.11 2026-11-28
-  - Name set to "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS)" on 2026-11-20.
+  - Intermediate title in an earlier revision, since superseded by the current Name: Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS).
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 
 1.0.10 2026-11-18
@@ -44,7 +50,7 @@
   - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
 
 1.0.6 2026-11-14
-  - Name changed to "fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026)".
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026).
   - GeneratedBy CodeURL now points to the conversion code in code/.
 
 1.0.5 2026-11-13

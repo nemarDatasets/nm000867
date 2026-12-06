@@ -6,7 +6,7 @@
 - Title (repository metadata): Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction
 - Retrieved: 2026-11-04T04:26:17Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: ODbL-1.0 (https://opendatacommons.org/licenses/odbl/1-0/); see LICENCE-source.txt.
-- Files: 383 of 383 original files (20,459,097,453 of 20,459,097,453 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 383 of 383 original files (20,459,097,453 of 20,459,097,453 bytes), same relative paths as released.
 - Checksums: doi_10.13026_x3vc-p627/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 383}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 385 files) are not part of the release and are not included.
 
@@ -17,3 +17,6 @@ Every original file was screened (archives and office files member by member, HD
 - Dates and times: 14 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
 - The BIDS validator does not read sourcedata/.
 
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .csv) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
