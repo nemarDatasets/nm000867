@@ -94,7 +94,7 @@
  "size_gb": "20.46",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 383 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
+ "local_path": "<workspace>/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
  "mirrors": "physionet:neuro-stress-resilience-hci (decide-loop duplicate); 10.13026/9m4y-3n35 (DataCite related)",
  "flags": "fs 250.0 > 100 Hz (not DOT/TD)",
  "notes": "hours by format generic:xlsx=0.119, generic:csv=2.416 (counted: generic:csv)",

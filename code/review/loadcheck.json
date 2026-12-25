@@ -6,7 +6,7 @@
   {
    "file": "sub-01/nirs/sub-01_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-01_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-01_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -50,7 +50,7 @@
   {
    "file": "sub-02/nirs/sub-02_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-02_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-02_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -94,7 +94,7 @@
   {
    "file": "sub-03/nirs/sub-03_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-03_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-03_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -138,7 +138,7 @@
   {
    "file": "sub-04/nirs/sub-04_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-04_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-04_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -182,7 +182,7 @@
   {
    "file": "sub-05/nirs/sub-05_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-05_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-05_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -226,7 +226,7 @@
   {
    "file": "sub-06/nirs/sub-06_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-06_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-06_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -270,7 +270,7 @@
   {
    "file": "sub-07/nirs/sub-07_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-07_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-07_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -314,7 +314,7 @@
   {
    "file": "sub-08/nirs/sub-08_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-08_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-08_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -358,7 +358,7 @@
   {
    "file": "sub-09/nirs/sub-09_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-09_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-09_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -402,7 +402,7 @@
   {
    "file": "sub-10/nirs/sub-10_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-10_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-10_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -446,7 +446,7 @@
   {
    "file": "sub-11/nirs/sub-11_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-11_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-11_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -490,7 +490,7 @@
   {
    "file": "sub-12/nirs/sub-12_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-12_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-12_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -534,7 +534,7 @@
   {
    "file": "sub-13/nirs/sub-13_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-13_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-13_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -578,7 +578,7 @@
   {
    "file": "sub-15/nirs/sub-15_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-15_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-15_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -622,7 +622,7 @@
   {
    "file": "sub-16/nirs/sub-16_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-16_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-16_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -666,7 +666,7 @@
   {
    "file": "sub-17/nirs/sub-17_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-17_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-17_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -710,7 +710,7 @@
   {
    "file": "sub-18/nirs/sub-18_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-18_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-18_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -754,7 +754,7 @@
   {
    "file": "sub-19/nirs/sub-19_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-19_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-19_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -798,7 +798,7 @@
   {
    "file": "sub-20/nirs/sub-20_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-20_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-20_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -842,7 +842,7 @@
   {
    "file": "sub-21/nirs/sub-21_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-21_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-21_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -886,7 +886,7 @@
   {
    "file": "sub-22/nirs/sub-22_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-22_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-22_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -930,7 +930,7 @@
   {
    "file": "sub-24/nirs/sub-24_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-24_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-24_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -974,7 +974,7 @@
   {
    "file": "sub-25/nirs/sub-25_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-25_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-25_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1018,7 +1018,7 @@
   {
    "file": "sub-26/nirs/sub-26_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-26_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-26_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1062,7 +1062,7 @@
   {
    "file": "sub-27/nirs/sub-27_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-27_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-27_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1106,7 +1106,7 @@
   {
    "file": "sub-28/nirs/sub-28_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-28_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-28_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1150,7 +1150,7 @@
   {
    "file": "sub-29/nirs/sub-29_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-29_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-29_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1194,7 +1194,7 @@
   {
    "file": "sub-30/nirs/sub-30_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-30_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-30_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1238,7 +1238,7 @@
   {
    "file": "sub-31/nirs/sub-31_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-31_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-31_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1282,7 +1282,7 @@
   {
    "file": "sub-32/nirs/sub-32_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-32_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-32_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1326,7 +1326,7 @@
   {
    "file": "sub-33/nirs/sub-33_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-33_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-33_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1370,7 +1370,7 @@
   {
    "file": "sub-34/nirs/sub-34_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-34_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-34_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1414,7 +1414,7 @@
   {
    "file": "sub-35/nirs/sub-35_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-35_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-35_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1458,7 +1458,7 @@
   {
    "file": "sub-36/nirs/sub-36_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-36_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-36_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",
@@ -1502,7 +1502,7 @@
   {
    "file": "sub-37/nirs/sub-37_task-matb_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-37_task-matb.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpin",
+    "Did not find any events.tsv associated with sub-37_task-matb.\n\nThe search strings were:\n<workspace>",
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S1_D1 hbo\" will be set to \"misc\".",
     "No BIDS -> MNE mapping found for channel type \"NIRSCWHBO\". Type of channel \"S2_D1 hbo\" will be set to \"misc\".",

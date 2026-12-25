@@ -1,7 +1,7 @@
 {
  "cid": "doi:10.13026/x3vc-p627",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
+ "target_dir": "<workspace>/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
  "time": "2026-11-04T13:51:00Z",
  "recordings": [
   {

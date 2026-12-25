@@ -13,6 +13,6 @@
  "size_gb": "20.46",
  "n_files": "383",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
+ "local_path": "<workspace>/fnirs500-20261103/data/doi/10.13026_x3vc-p627",
  "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction"
 }

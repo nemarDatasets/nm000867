@@ -1,9 +1,9 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Subject label of this BIDS dataset, one per participant"
   },
   "age_range": {
-    "Description": "Age band in years, as given per participant by the source table (column 'Age'; the source gives 5-year bands, not exact ages) (unit identified from the values; not stated in the source table, the deposit README or its paper text)",
+    "Description": "Age band in years, as given for each participant by the source table (column 'Age'); the source gives 5-year bands, not exact ages",
     "Units": "year",
     "Format": "string",
     "Levels": {
@@ -13,11 +13,11 @@
       "31-35": "31 to 35 years",
       "36-40": "36 to 40 years"
     },
-    "Source": "Per-participant values from the source table sourcedata/doi_10.13026_x3vc-p627/demographicCDrisk.csv (column 'Age'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "demographicCDrisk.csv of the source release (https://doi.org/10.13026/x3vc-p627), column 'Age'"
   },
   "cd_risc_score": {
-    "Description": "Connor-Davidson Resilience Scale (CD-RISC) score, as given per participant by the source table (column 'CD-RISC'); instrument named in the deposit paper text sourcedata/paper/10.13026_x3vc-p627.txt line 44 ('the 10-item Connor-Davidson Resilience Scale (CD-RISC)'), and line 46 describes demographicCDrisk.csv as 'Demographics + CD-RISC resilience scores'",
-    "Source": "Per-participant values from the source table sourcedata/doi_10.13026_x3vc-p627/demographicCDrisk.csv (column 'CD-RISC'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Description": "Score on the 10-item Connor-Davidson Resilience Scale (CD-RISC), 0 to 40, higher scores indicate greater resilience (source column 'CD-RISC')",
+    "Source": "demographicCDrisk.csv of the source release (https://doi.org/10.13026/x3vc-p627), column 'CD-RISC'"
   },
   "sex": {
     "Description": "Sex of the participant, as given per participant by the source table",
@@ -25,6 +25,6 @@
       "M": "male",
       "F": "female"
     },
-    "Source": "Per-participant values from the source table sourcedata/doi_10.13026_x3vc-p627/demographicCDrisk.csv (column 'Gender'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "demographicCDrisk.csv of the source release (https://doi.org/10.13026/x3vc-p627), column 'Gender'"
   }
 }
