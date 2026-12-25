@@ -5,7 +5,7 @@ Automated signal quality and feasibility summary for `Neurophysiological Dataset
 - **QC Status**: PASSED
 - **Modality**: FNIRS
 - **Tier**: light
-- **NeuralReport Mode**: route_study+validate_study(fnirs)
+- **NeuralReport Mode**: fnirs_toml_qc
 - **Subjects Analyzed**: 35
 - **Recordings Loaded**: 35 / 35
 - **Total Recording Duration**: 19.2442 hours

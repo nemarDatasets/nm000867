@@ -1,6 +1,6 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit bfd3ff0319 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_13026_x3vc_p627.json when one was used).
+- conversion/scripts/: the fnirs_bids converter exactly as it was at commit bfd3ff0319 (the commit that wrote this tree; since version 1.0.18 local paths and contact addresses are replaced by placeholders, so set them before running; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_13026_x3vc_p627.json when one was used).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
 - conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). The original files are not in this repository: download the release (https://doi.org/10.13026/x3vc-p627) into sourcedata/doi_10.13026_x3vc-p627/ first.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.

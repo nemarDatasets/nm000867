@@ -9,10 +9,12 @@
   - code/: local paths and contact addresses removed; code/README says that the original files must be downloaded first.
   - LICENSE: official ODbL-1.0 text.
   - derivatives/neuralreport/ added: signal quality report.
-  - No recording, channel table or optode table changed.
+  - *_events.tsv and task-matb_events.json added: phase markers from the last row of the source tables.
+  - Unit uM removed from channels.tsv and from the SNIRF dataUnit field, because the source does not state a unit. Signal values and time vectors are unchanged.
+  - README: File layout, Units and Events sections added.
 
 1.0.17	2026-12-06
-  - 2026-12-25 NEMAR admin edit: removed the original source files ; no recording, channel or event file changed.
+  - 2026-12-25 NEMAR admin edit: removed the original source files; no recording, channel or event file changed.
   - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
   - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
@@ -61,7 +63,7 @@
   - dataset_description.json: GeneratedBy description reworded accordingly.
 
 1.0.7	2026-11-17
-  - README: outdated note saying that the original files are not included removed (they are under the original source files).
+  - README: outdated note saying that the original files are not included removed (they were in the source folder at that time).
 
 1.0.6	2026-11-14
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026).

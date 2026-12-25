@@ -20,9 +20,16 @@ DatasetType is `derivative` because the converted values are concentration chang
 
 ## What is included and what is not
 
-Included: the HbO and HbR rows (rows 18 to 33) of the EEG/fNIRS/eye-tracking table of each of the 35 participants.
+Included: the HbO and HbR rows (rows 18 to 33) and the marker row (last row) of the EEG/fNIRS/eye-tracking table of each of the 35 participants.
 
-Not included, and available from PhysioNet: EEG, eye tracking, the fNIRS optical-density rows (rows 2 to 17), wristband recordings (acceleration, blood volume pulse, electrodermal activity, heart rate, inter-beat intervals, temperature), MATB-II task performance, the event markers, and the two sensor coordinate files. The original files are not part of this repository.
+Not included, and available from PhysioNet: EEG, eye tracking, the fNIRS optical-density rows (rows 2 to 17), wristband recordings (acceleration, blood volume pulse, electrodermal activity, heart rate, inter-beat intervals, temperature), MATB-II task performance, and the two sensor coordinate files. The original files are not part of this repository.
+
+## File layout
+
+- `sub-<label>/nirs/`: one folder per participant with the recording (`*_task-matb_nirs.snirf`), its description (`*_nirs.json`), the channel table (`*_channels.tsv`), the events (`*_events.tsv`), the optode table (`*_optodes.tsv`) and the coordinate system file (`*_coordsystem.json`).
+- `task-matb_events.json`: description of the event columns and labels.
+- `participants.tsv` and `participants.json`: participant table and column descriptions.
+- `code/`: conversion code, facts and checks. `derivatives/neuralreport/`: signal quality report.
 
 ## Participants
 
@@ -40,11 +47,22 @@ The source does not state the following. They were derived and are marked in `co
 
 - Row order (HbO then HbR, channels 1 to 8): the concentration rows are an exact linear combination of the optical-density rows, and the coefficients match the 850 and 760 nm extinction of HbO and HbR.
 - Channel pairs: channels 1 to 4 use sources S1 to S4 with detector D1 (right, AF6); channels 5 to 8 use sources S5 to S8 with detector D2 (left, AF5).
-- Unit uM: chosen because the cardiac pulsation is implausibly large in mM. In uM the signals are small (median standard deviation 0.0585 uM for HbO and 0.00476 uM for HbR), so treat absolute amplitudes with caution.
+
+## Units
+
+The source does not state the unit of the HbO and HbR values, and the unit could not be verified from the release. `channels.tsv` therefore gives n/a and the SNIRF files have no `dataUnit` field. Earlier versions said uM, which was inferred from the size of the cardiac pulsation. Do not interpret absolute amplitudes. The numbers are those of the release: all samples of all 35 recordings were compared with the source tables and are identical.
+
+## Events
+
+`*_events.tsv` lists 179 markers from the last row of the source tables. The source stores them without labels, about six minutes apart. The labels in `trial_type` follow the published phase order. The note of the depositors for participant 15 confirms that Stress 1 normally starts at the second marker. Resting Baseline is the time before `working_baseline`. Durations are n/a.
+
+- Four recordings have additional markers, labelled `unassigned_marker`. For sub-15, sub-25 and sub-26 the notes of the depositors say which markers count. For sub-11 there is no note; its first marker was set aside because the other five are six minutes apart.
+- sub-16 has four phase markers, because the session was stopped early.
+- In sub-02 the fourth marker follows the third after 310 seconds instead of about 360. It is kept as recorded.
 
 ## Known limitations
 
-- No event files are provided. The source describes markers for the phase transitions, but they were not converted.
+- The markers are in `*_events.tsv` only, not in the SNIRF files.
 - `optodes.tsv` coordinates are n/a. The source has a coordinate file (`fNIRS_frontal.xyz`) that was not converted.
 - Every recording starts with 24 to 44 zero-valued samples (0.10 to 0.18 seconds), kept as converted.
 - Recording lengths range from 1260.66 to 2125.89 seconds.

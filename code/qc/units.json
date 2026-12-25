@@ -1,7 +1,7 @@
 {
  "id": "doi_10_13026_x3vc_p627",
  "qc_version": "qc-1",
- "tree": "<workspace>/fnirs-bids-20261104/work/doi_10_13026_x3vc_p627/bids",
+ "tree": "<workspace>/fnirs-bids-20261104/workdir/doi_10_13026_x3vc_p627/bids",
  "n_recordings": 35,
  "n_read": 35,
  "read_errors": [],

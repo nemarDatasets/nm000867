@@ -1,0 +1,27 @@
+{
+  "onset": {
+    "Description": "Time of the marker sample, relative to the first sample of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "n/a: the source marks phase starts only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Phase that starts at the marker. The source stores unlabelled markers; labels follow the published phase order and the notes of the depositors (see README)",
+    "Levels": {
+      "working_baseline": "Start of the Working Baseline phase",
+      "stress_1": "Start of the Stress 1 phase",
+      "recovery_1": "Start of the Recovery 1 phase",
+      "stress_2": "Start of the Stress 2 phase",
+      "recovery_2": "Start of the Recovery 2 phase",
+      "unassigned_marker": "Additional marker that does not start a phase"
+    }
+  },
+  "value": {
+    "Description": "Marker value in the last row of the source table",
+    "Levels": {
+      "1": "Marker present"
+    }
+  }
+}
