@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction",
-  "description": "This dataset contains multimodal neurophysiological and physiological recordings collected to investigate stress resilience during human-computer interaction. This NEMAR copy provides the functional near-infrared spectroscopy component, as oxygenated and deoxygenated haemoglobin concentration changes from 35 participants performing the MATB task. The data are converted to BIDS-NIRS (SNIRF) without altering the released signal values.",
-  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus continuous-wave system (8 channels, 760 and 850 nm) at 250 Hz. The released HbO and HbR concentration tables were converted unchanged to SNIRF 1.1 and BIDS 1.10, and the converted files were checked against the source samples, time vectors and channel lists.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 participants performing a multi-attribute task battery (MATB) to investigate stress resilience during human-computer interaction. The original release also includes EEG, electrodermal activity, blood volume pulse, inter-beat interval, heart rate and accelerometer data. This NEMAR copy converts the released oxygenated and deoxygenated haemoglobin concentration changes to BIDS-NIRS (SNIRF) with signal values unchanged.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a g.tec g.Nautilus system (8 channels, 760 and 850 nm wavelengths) at 250 Hz. The released HbO and HbR concentration tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,16 +21,15 @@
       "term": "human-computer interaction"
     },
     {
-      "term": "Hemoglobins",
+      "term": "hemoglobin"
+    },
+    {
+      "term": "multi-attribute task battery"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
-    },
-    {
-      "term": "multimodal physiological recording"
-    },
-    {
-      "term": "MATB task"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -56,10 +55,9 @@
     "nirs"
   ],
   "sizes": [
-    "23.45 GB (410 files)"
+    "4.48 GB (93 files)"
   ],
   "formats": [
-    ".csv",
     ".json",
     ".md",
     ".py",
@@ -67,8 +65,7 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xyz",
     ".yml"
   ],
-  "source_hash": "f7d9fa98d33337f5b910a3b235328e805619db28a957965d8dd6bffcf020375f"
+  "source_hash": "431bb307ef6f4fa433153a5c5446fce7f3d1702d1d8e096dc5122d28c095d7c7"
 }
