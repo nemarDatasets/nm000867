@@ -1,6 +1,0 @@
-Repository record: Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction
-DOI: https://doi.org/10.13026/x3vc-p627
-Journal / year: n/a 2026
-File: 10.13026_x3vc-p627.txt: plain text of the copy at https://api.datacite.org/dois/10.13026%2Fx3vc-p627 (1.0.0); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/); redistribution allowed. Source of the licence statement: facts lane text/nm000867.meta.json (licence_of_this_copy), retrieved 2026-11-08T15:32:06Z.
-Please cite the repository record; the licence terms above apply to these files.

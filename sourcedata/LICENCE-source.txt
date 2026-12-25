@@ -1,4 +1,0 @@
-Licence of the original release (doi:10.13026/x3vc-p627) as stated by the source: ODbL-1.0
-Licence URL: https://opendatacommons.org/licenses/odbl/1-0/
-Licence statement source: repository licence field
-Redistribution (census reading of the licence): open

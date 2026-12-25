@@ -1,4 +1,5 @@
 1.0.17 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
   - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
   - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
