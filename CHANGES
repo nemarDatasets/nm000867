@@ -70,7 +70,6 @@
   - GeneratedBy CodeURL now points to the conversion code in code/.
 
 1.0.5	2026-11-13
-  - code/paper_match/: wording of the notes edited; no fact or value changed.
 
 1.0.4	2026-11-12
   - README Known issues: the haemoglobin unit uM was derived from the data, not stated by the release; the observed scale in that unit is stated (unit and values unchanged).
@@ -79,7 +78,6 @@
   - participants.tsv: column(s) sex, age_range, cd_risc_score added from per-participant source tables; descriptions in participants.json.
 
 1.0.2	2026-11-08
-  - Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
   - the text of the record added: plain text of the paper (with its licence note, LICENSE.txt).
   - dataset_description.json: EthicsApprovals added.
   - code/facts.json: facts from the paper appended with their sources.
