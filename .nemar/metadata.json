@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction",
-  "description": "This BIDS-NIRS derivative dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 35 participants performing the MATB-II multitasking battery under stress. It provides oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, converted to SNIRF from the PhysioNet release by Roy and Nuamah. The task has six phases: resting baseline, working baseline, two stress phases and two recovery phases. Participant resilience scores (CD-RISC) are included.",
-  "methods_description": "Data were recorded with a g.tec g.Nautilus fNIRS-32 hybrid EEG-fNIRS system (760 and 850 nm wavelengths, 250 Hz, 16 channels: 8 HbO and 8 HbR) during the MATB-II task. The released concentration values were written to SNIRF unchanged, without filtering, resampling, cropping or rescaling.",
+  "description": "A BIDS-NIRS derivative conversion of the functional near-infrared spectroscopy (fNIRS) portion of the PhysioNet release by Roy and Nuamah. It contains oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 35 participants performing the MATB-II multitasking battery under stress. The task has six consecutive phases, from resting baseline through two stress and recovery periods. Recordings were made with a g.tec g.Nautilus fNIRS-32 system and are stored in SNIRF format together with event markers and participant resilience scores (CD-RISC).",
+  "methods_description": "fNIRS was recorded with a g.tec g.Nautilus fNIRS-32 hybrid EEG-fNIRS system (760 and 850 nm wavelengths, 16 channels, 250 Hz) while participants performed the MATB-II task. The task phases were Resting Baseline, Working Baseline, Stress 1, Recovery 1, Stress 2 and Recovery 2. The released HbO and HbR values were converted unchanged to SNIRF. Event markers were taken from the source tables and labelled by the published phase order.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,10 +15,15 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "stress"
     },
     {
-      "term": "resilience"
+      "term": "psychological resilience"
     },
     {
       "term": "human-computer interaction"
@@ -27,10 +32,7 @@
       "term": "MATB-II"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "multitasking"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -56,7 +58,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.48 GB (93 files)"
+    "6.63 GB (128 files)"
   ],
   "formats": [
     ".html",
@@ -69,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b7ee13aee53280452fc05fe590c86c82fb168998ef1f1a10db49eb1f266fb6e1"
+  "source_hash": "842afbd5da4ea6f7733227ec4890db2ec607efb50e0fcf2deb45d63a028ea239"
 }
