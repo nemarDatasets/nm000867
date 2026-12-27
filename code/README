@@ -1,10 +1,11 @@
-# code/ of this NEMAR deposit
+# Conversion and analysis materials
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit bfd3ff0319 (the commit that wrote this tree; since version 1.0.18 local paths and contact addresses are replaced by placeholders, so set them before running; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_13026_x3vc_p627.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). The original files are not in this repository: download the release (https://doi.org/10.13026/x3vc-p627) into sourcedata/doi_10.13026_x3vc-p627/ first.
+The conversion scripts are an archive based on commit bfd3ff0319. Local paths and contact details have been redacted. The copy omits unrelated repository identifiers.
+
+The conversion launcher cannot reproduce this release on its own. It expects the original files from https://doi.org/10.13026/x3vc-p627, a measurement inventory and a dataset-specific table configuration. Only the census and plan records are bundled as conversion inputs. The measurement inventory and table configuration are absent. The launcher accepts absolute paths in `FNIRS_MEASURE_INVENTORY` and `FNIRS_TABLE_CONFIG`. The plan contains preliminary estimates. For final counts see the conversion summary and the dataset README.
+
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
+- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: optional processing into derivatives/.
 - summary.json: conversion summary written by the converter.

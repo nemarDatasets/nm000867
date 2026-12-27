@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id doi_10_13026_x3vc_p627 --source "$ROOT/sourcedata/doi_10.13026_x3vc-p627" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/doi_10_13026_x3vc_p627.json" --commit bfd3ff0319
+  --out "$OUT" --work "$WORK" --config "${FNIRS_TABLE_CONFIG:?Supply the original table configuration as an absolute path}" --commit bfd3ff0319

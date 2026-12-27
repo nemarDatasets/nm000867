@@ -1,3 +1,8 @@
+1.0.19	2026-12-27
+  - Reconciled the README with the SNIRF inventory and event tables. Eight optode pairs yield 16 haemoglobin channels per recording.
+  - Clarified the concentration data used from PhysioNet 1.0.0 (10.13026/x3vc-p627) and the limits of the archived conversion scripts.
+  - Removed unrelated repository references from the bundled code and corrected processing guidance. Recording files are unchanged.
+
 1.0.18	2026-12-25
   - *_nirs.json: conversion notes (FactsProvenance) moved to code/facts.json, which already held them.
   - Earlier entries name removed files in words instead of paths.

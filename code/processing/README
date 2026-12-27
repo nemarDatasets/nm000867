@@ -6,8 +6,7 @@ copy carries a config file in the same style (config.py) and a small runner buil
     pip install mne mne-bids h5py          # optional: mne-nirs for short-channel regression
     python code/processing/fnirs_pipeline.py --config code/processing/config.py
 
-Steps per recording: read with mne_bids, raw intensity -> optical density, scalp-coupling index (channels below
-sci_threshold marked bad), TDDR motion correction, modified Beer-Lambert law (ppf), optional short-channel regression,
-band-pass l_freq..h_freq, events from events.tsv, epochs (epochs_tmin..epochs_tmax, baseline) and evoked responses.
+These recordings already contain HbO and HbR. The runner skips intensity conversion, scalp coupling, motion correction for optical density and the Beer–Lambert calculation. It filters the concentration data and can extract epochs from events. The default includes unassigned markers. Select the desired conditions in the configuration before analysis.
+
 Outputs go to derivatives/fnirs-pipeline/ (raw *_proc-haemo_raw.fif, *_epo.fif, *_ave.fif, *_qc.json, summary.json).
-config.py lists this dataset's tasks and event types; edit it (conditions, windows, filters) for a given analysis.
+config.py sets the task and filter defaults. Edit it (conditions, windows, filters) for a given analysis.

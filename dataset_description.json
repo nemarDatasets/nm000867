@@ -13,13 +13,12 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+      "Name": "PhysioNet source concentration data",
+      "Description": "The authors supplied haemoglobin concentration changes in rows 18–33 alongside optical density in rows 2–17. The conversion uses the concentration rows directly. PhysioNet does not specify the calculation or concentration units."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "bfd3ff0319",
-      "CodeURL": "https://github.com/nemarDatasets/nm000867/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -34,5 +33,5 @@
   "EthicsApprovals": [
     "This study was approved by the Institutional Review Board at Oklahoma State University (IRB-23-326) and conducted in accordance with the Declaration of Helsinki ethical guidelines."
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }
