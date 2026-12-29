@@ -33,5 +33,6 @@
   "EthicsApprovals": [
     "This study was approved by the Institutional Review Board at Oklahoma State University (IRB-23-326) and conducted in accordance with the Declaration of Helsinki ethical guidelines."
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.20",
+  "DatasetDOI": "10.82901/nemar.nm000867"
 }
