@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction`.
+Automated signal quality and feasibility summary for `Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

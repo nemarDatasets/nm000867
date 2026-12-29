@@ -1,10 +1,10 @@
-# Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction
+# Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)
 
 This BIDS-NIRS derivative contains only the fNIRS concentration signals from the PhysioNet study by Roy and Nuamah. Participants performed the Multi-Attribute Task Battery-II (MATB-II) under stress.
 
 ## Recording inventory
 
-Each of the 35 participants has one continuous SNIRF recording. The 35 recordings total 19.244 hours and have no separate session directories. Acquisition and stored sampling rates are both 250 Hz.
+Each of the 35 participants has one continuous SNIRF recording. The 35 recordings total 19.244 hours and have no separate session directories. The files are sampled at 250 Hz, the rate given by the source. The signal itself was updated more slowly: in all 560 channels the values change only about 30 to 50 times per second, and 80 to 88% of the samples repeat the one before.
 
 The authors describe eight prefrontal fNIRS channels measured with a g.tec g.Nautilus fNIRS-32 at 760 and 850 nm. Each source–detector pair contributes two concentration signals, oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR). This gives 16 channels per recording in the SNIRF data, channel tables and NIRS sidecars.
 

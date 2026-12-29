@@ -1,98 +1,70 @@
+1.0.20	2026-12-29
+  - Name: kept the title of the source and added that this copy holds the prefrontal fNIRS only.
+  - README: the signal was updated more slowly than the 250 Hz of the files.
+  - Entry 1.0.19 corrected (sub-26); this history shortened. No recording changed.
+
 1.0.19	2026-12-27
-  - Reconciled the README with the SNIRF inventory and event tables. Eight optode pairs yield 16 haemoglobin channels per recording.
-  - Clarified the concentration data used from PhysioNet 1.0.0 (10.13026/x3vc-p627) and the limits of the archived conversion scripts.
-  - Removed unrelated repository references from the bundled code and corrected processing guidance. Recording files are unchanged.
+  - The SNIRF file of sub-26 was rebuilt on 2026-12-26. The other 34 recording files are unchanged.
+  - README reconciled with the SNIRF inventory and event tables: eight optode pairs give 16 haemoglobin channels per recording.
+  - Notes on the source data (10.13026/x3vc-p627, version 1.0.0) and on the archived scripts clarified.
 
 1.0.18	2026-12-25
-  - *_nirs.json: conversion notes (FactsProvenance) moved to code/facts.json, which already held them.
-  - Earlier entries name removed files in words instead of paths.
-  - README rewritten to describe the files in this version: it no longer describes the original source files (removed on 2026-12-25), and it lists the sex, age_range and cd_risc_score columns of participants.tsv.
-  - EthicsApprovals: replaced by the exact sentence of the PhysioNet record, which gives the approval number (IRB-23-326).
-  - SourceDatasets: Version 1.0.0 added.
-  - *_nirs.json: Manufacturer and ManufacturersModelName added from the PhysioNet record.
-  - participants.json: source descriptions point to the source release.
-  - code/: local paths and contact addresses removed; code/README says that the original files must be downloaded first.
-  - LICENSE: official ODbL-1.0 text.
-  - derivatives/neuralreport/ added: signal quality report.
   - *_events.tsv and task-matb_events.json added: phase markers from the last row of the source tables.
-  - Unit uM removed from channels.tsv and from the SNIRF dataUnit field, because the source does not state a unit. Signal values and time vectors are unchanged.
-  - README: File layout, Units and Events sections added.
+  - Unit uM removed from channels.tsv and from the SNIRF files, because the source does not state a unit. Signal values and time vectors are unchanged.
+  - EthicsApprovals, source version, device model and LICENSE text completed from the PhysioNet record.
+  - README rewritten for the current files; sidecars and code/ cleaned; derivatives/neuralreport/ added.
 
 1.0.17	2026-12-06
   - 2026-12-25 NEMAR admin edit: removed the original source files; no recording, channel or event file changed.
-  - removed 1 redundant original source file(s) (1 x .csv) from the release tree.
-  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
-  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+  - README and CHANGES revised.
 
 1.0.16	2026-12-02
-  - aligned dataset Name with source metadata title.
-  - aligned README H1 title with dataset Name.
-  - normalized SourceDatasets DOI to bare identifier.
-  - removed 13 auxiliary document/image/debris file(s).
-  - populated HowToAcknowledge citation.
-  - added README citation section.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - updated sourcedata provenance note in README.
-  - updated sourcedata provenance note in the notes on the source files.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+  - Title, source DOI, citation, licence and ethics sections revised; 13 document or image files removed.
 
 1.0.15	2026-12-01
-  - Removed 3 document/image files flagged by the identifier screen (QC plots and/or paper PDF under code/qc/ or the paper folder); the paper remains cited by DOI. No recording data file changed.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+  - 3 document or image files removed.
 
 1.0.14	2026-11-30
-  - CHANGES rewritten as a consistent, dated release history; no data changed.
+  - CHANGES rewritten as a dated release history.
 
 1.0.13	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in the label table (it said the mapping was not included).
-  - the notes on the source files: heading no longer calls this copy private.
+  - README notes corrected.
 
 1.0.12	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers. No data value was changed.
 
 1.0.11	2026-11-28
-  - Intermediate title in an earlier revision, since superseded by the current Name: Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (fNIRS).
-  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
+  - DatasetType set to derivative: the release holds HbO and HbR concentration changes, not light intensities. No data file changed.
 
 1.0.10	2026-11-18
-  - the source licence note: wording on redistribution corrected; the source licence permits redistribution.
+  - Licence note corrected.
 
 1.0.9	2026-11-18
-  - LICENSE added with the full licence text; Version field added to dataset_description.json.
+  - LICENSE and Version added.
 
 1.0.8	2026-11-18
-  - README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
-  - dataset_description.json: GeneratedBy description reworded accordingly.
+  - Wording in README and GeneratedBy corrected.
 
 1.0.7	2026-11-17
-  - README: outdated note saying that the original files are not included removed (they were in the source folder at that time).
+  - Outdated README note removed.
 
 1.0.6	2026-11-14
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS, EEG, eye tracking, EDA, PPG, temperature and motion of stress resilience in multitasking (Roy and Nuamah 2026).
-  - GeneratedBy CodeURL now points to the conversion code in code/.
+  - Title and code link updated.
 
 1.0.5	2026-11-13
+  - No description recorded.
 
 1.0.4	2026-11-12
-  - README Known issues: the haemoglobin unit uM was derived from the data, not stated by the release; the observed scale in that unit is stated (unit and values unchanged).
+  - README: note on the concentration unit.
 
 1.0.3	2026-11-12
-  - participants.tsv: column(s) sex, age_range, cd_risc_score added from per-participant source tables; descriptions in participants.json.
+  - participants.tsv: sex, age_range and cd_risc_score added from the source tables.
 
 1.0.2	2026-11-08
-  - the text of the record added: plain text of the paper (with its licence note, LICENSE.txt).
-  - dataset_description.json: EthicsApprovals added.
-  - code/facts.json: facts from the paper appended with their sources.
+  - EthicsApprovals and facts from the paper added.
 
 1.0.1	2026-11-05
-  - the source folder added: the 383 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); the notes on the source files and the source licence note describe origin and licence.
-  - code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-  - code/qc/ added: QC results (unit and channel-layout checks).
-  - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-  - CHANGES added.
+  - Conversion code, processing scripts and quality checks added.
 
 1.0.0	2026-11-05
-  - Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction" (doi:10.13026/x3vc-p627): 35 participants, 35 recordings. The dataset Name was "fNIRS and physiology of stress resilience during human-computer interaction (Roy et al. 2026)".
+  - Initial BIDS-NIRS conversion of doi:10.13026/x3vc-p627: 35 participants, 35 recordings.

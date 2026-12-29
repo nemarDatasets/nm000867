@@ -1,5 +1,5 @@
 {
-  "Name": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction",
+  "Name": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "ODbL-1.0",
@@ -33,5 +33,5 @@
   "EthicsApprovals": [
     "This study was approved by the Institutional Review Board at Oklahoma State University (IRB-23-326) and conducted in accordance with the Declaration of Helsinki ethical guidelines."
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }

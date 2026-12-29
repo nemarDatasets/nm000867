@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T23:41:33+00:00",
   "dataset_id": "nm000867",
-  "dataset_title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction",
+  "dataset_title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
