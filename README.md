@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000867-blue)](https://doi.org/10.82901/nemar.nm000867)
+
 # Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)
 
 This BIDS-NIRS derivative contains only the fNIRS concentration signals from the PhysioNet study by Roy and Nuamah. Participants performed the Multi-Attribute Task Battery-II (MATB-II) under stress.
