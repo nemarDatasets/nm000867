@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neurophysiological Dataset of Stress Resilience During Human-Computer Interaction (prefrontal fNIRS)",
-  "description": "A BIDS-NIRS derivative of the PhysioNet dataset on stress resilience during human-computer interaction. It contains prefrontal fNIRS oxygenated and deoxygenated haemoglobin concentration signals from 35 participants performing the Multi-Attribute Task Battery-II (MATB-II) under stress. Recordings cover resting and working baselines, two stress phases, and two recovery phases. Phase event markers and participant resilience scores (CD-RISC) are included.",
-  "methods_description": "Eight prefrontal fNIRS channels were recorded with a g.tec g.Nautilus fNIRS-32 at 760 and 850 nm, giving HbO and HbR signals (16 channels per recording) at 250 Hz. Participants performed MATB-II across baseline, stress and recovery phases. Source concentration values were written to SNIRF unchanged, and event markers were taken from the last row of the source tables.",
+  "description": "A BIDS-NIRS derivative of the PhysioNet dataset on stress resilience during human-computer interaction. It contains prefrontal fNIRS oxygenated and deoxygenated haemoglobin concentration signals from 35 participants performing the Multi-Attribute Task Battery-II (MATB-II) under stress. Recordings are provided in SNIRF format with event markers for baseline, stress, and recovery phases, along with resilience scores (CD-RISC) and demographics.",
+  "methods_description": "Prefrontal fNIRS was recorded with a g.tec g.Nautilus fNIRS-32 at 760 and 850 nm (eight channels, each giving HbO and HbR, 16 channels per recording, sampled at 250 Hz). Participants performed MATB-II across Resting Baseline, Working Baseline, Stress 1, Recovery 1, Stress 2 and Recovery 2 phases. Source concentration values were written to SNIRF unchanged, and event markers were taken from the source tables.",
   "license": "ODbL-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,7 +15,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "stress resilience"
+      "term": "stress"
+    },
+    {
+      "term": "psychological resilience"
     },
     {
       "term": "human-computer interaction"
@@ -24,10 +27,10 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "MATB-II"
+      "term": "hemoglobin"
     },
     {
-      "term": "hemoglobin"
+      "term": "MATB-II"
     }
   ],
   "related_identifiers": [
@@ -66,5 +69,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a2e71092bc0e1ca5130c693556021a96c8ed846a80f4b51253b081489a2c1a63"
+  "source_hash": "717e4f3f2a92cc605a6ce35dc9783f29228510c650fb0efc7d85ecce4e7a3a0b"
 }
